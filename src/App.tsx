@@ -7,9 +7,11 @@ function App() {
     <>
      <h1> cagaanan2 counter</h1>
      <br />
-     <button onClick={() => setCount (count - 1)}> - </button>
-     <div> {count} </div> 
-     <button onClick ={() => setCount (count + 1)}> + </button>
+     <div> <style={{display: "flex"}}>
+       <button onClick={() => setCount (count - 1)}> - </button>
+       <div> {count} </div> 
+       <button onClick ={() => setCount (count + 1)}> + </button>
+      </div>
      </>
    );
   }
